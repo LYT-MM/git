@@ -1,0 +1,31 @@
+# Keil 编译输出（不需要提交）
+Objects/
+Listings/
+DebugConfig/
+*.axf
+*.hex
+*.bin
+*.o
+*.d
+*.crf
+*.lst
+*.map
+*.htm
+*.lnp
+*.dep
+*.iex
+*.tra
+*.plg
+*.bak
+*.scvd
+
+# Keil 用户个人设置（换电脑会自动重建）
+*.uvguix.*
+*.uvoptx
+
+# 系统与编辑器垃圾文件
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.log
